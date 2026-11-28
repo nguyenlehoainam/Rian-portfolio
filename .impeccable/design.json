@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T17:27:22.543Z",
+  "title": "Design System: DJ RIAN",
+  "extensions": {
+    "colorMeta": {
+      "cyan": {
+        "role": "primary",
+        "displayName": "Stage Cyan",
+        "tonalRamp": [
+          "oklch(0.15 0.09 220)",
+          "oklch(0.25 0.09 220)",
+          "oklch(0.35 0.09 220)",
+          "oklch(0.45 0.09 220)",
+          "oklch(0.55 0.09 220)",
+          "oklch(0.65 0.09 220)",
+          "oklch(0.8 0.09 220)",
+          "oklch(0.95 0.09 220)"
+        ]
+      },
+      "magenta": {
+        "role": "secondary",
+        "displayName": "Stage Magenta",
+        "tonalRamp": [
+          "oklch(0.15 0.15 325)",
+          "oklch(0.25 0.15 325)",
+          "oklch(0.35 0.15 325)",
+          "oklch(0.45 0.15 325)",
+          "oklch(0.55 0.15 325)",
+          "oklch(0.65 0.15 325)",
+          "oklch(0.8 0.15 325)",
+          "oklch(0.95 0.15 325)"
+        ]
+      },
+      "stage": {
+        "role": "neutral",
+        "displayName": "Stage Navy",
+        "tonalRamp": [
+          "oklch(0.15 0.03 265)",
+          "oklch(0.25 0.03 265)",
+          "oklch(0.35 0.03 265)",
+          "oklch(0.45 0.03 265)",
+          "oklch(0.55 0.03 265)",
+          "oklch(0.65 0.03 265)",
+          "oklch(0.8 0.03 265)",
+          "oklch(0.95 0.03 265)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Condensed stage lettering",
+        "purpose": "Artist name and brand."
+      },
+      "body": {
+        "displayName": "Vietnamese body copy",
+        "purpose": "Profile statements and supporting content."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "stage-ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Hero entrance and photographic hover."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "800ms",
+        "purpose": "Single portrait reveal."
+      },
+      {
+        "name": "ambient-light",
+        "value": "14s / 17s",
+        "purpose": "Optional slow cyan and magenta stage lighting."
+      },
+      {
+        "name": "photo-hover",
+        "value": "800ms",
+        "purpose": "Bounded 1.035 image scale on pointer hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1600px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "small-mobile",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Booking button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Direct phone booking action.",
+      "html": "<button class=\"ds-book\">Liên hệ booking</button>",
+      "css": ".ds-book{font-family:var(--body,sans-serif);font-size:.875rem;font-weight:600;min-height:52px;padding:13px 22px;background:var(--cyan,#5ae4ff);color:var(--navy,#060c1a);border:1px solid transparent;border-radius:0}.ds-book:hover{background:#a0f0ff}.ds-book:focus-visible{outline:2px solid var(--cyan,#5ae4ff);outline-offset:6px}"
+    },
+    {
+      "name": "Profile download",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary source PDF action.",
+      "html": "<button class=\"ds-download\">Tải profile PDF</button>",
+      "css": ".ds-download{font-family:var(--body,sans-serif);font-size:.875rem;font-weight:600;min-height:52px;padding:13px 22px;background:transparent;color:var(--white,#edf3ff);border:1px solid var(--line,#27364d);border-radius:0}.ds-download:hover{border-color:var(--cyan,#5ae4ff);color:var(--cyan,#5ae4ff)}.ds-download:focus-visible{outline:2px solid var(--cyan,#5ae4ff);outline-offset:6px}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Plain links with cyan active treatment.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#about\">Giới thiệu</a><a href=\"#sound\">Âm nhạc</a><a href=\"#booking\">Booking</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:24px;background:var(--navy,#060c1a);padding:16px}.ds-nav a{font-family:var(--body,sans-serif);font-size:.875rem;font-weight:600;color:var(--white,#edf3ff);text-decoration:none}.ds-nav a:hover{color:var(--cyan,#5ae4ff)}.ds-nav a:focus-visible{outline:2px solid var(--cyan,#5ae4ff);outline-offset:6px}"
+    },
+    {
+      "name": "Genre row",
+      "kind": "custom",
+      "description": "Condensed genre lettering over a hairline.",
+      "html": "<div class=\"ds-genre\">VINAHOUSE</div>",
+      "css": ".ds-genre{font-family:var(--display,sans-serif);font-weight:700;font-size:34px;line-height:1.2;color:var(--white,#edf3ff);background:var(--surface,#0a1426);padding:22px 20px;border-block:1px solid var(--line,#27364d)}"
+    },
+    {
+      "name": "Copy phone",
+      "kind": "button",
+      "description": "Text action with an underline boundary.",
+      "html": "<button class=\"ds-copy\">Sao chép số điện thoại</button>",
+      "css": ".ds-copy{font-family:var(--body,sans-serif);font-size:.875rem;color:var(--muted,#b4c4de);border:0;border-bottom:1px solid var(--line,#27364d);background:none;min-height:44px;padding:5px 0;border-radius:0}.ds-copy:hover{color:var(--cyan,#5ae4ff);border-color:var(--cyan,#5ae4ff)}.ds-copy:focus-visible{outline:2px solid var(--cyan,#5ae4ff);outline-offset:6px}"
+    },
+    {
+      "name": "Motion switch",
+      "kind": "button",
+      "description": "Visible manual motion preference control.",
+      "html": "<button class=\"ds-motion\" aria-pressed=\"false\">Chuyển động: bật</button>",
+      "css": ".ds-motion{font-family:var(--body,sans-serif);font-size:.875rem;color:var(--white,#edf3ff);background:transparent;border:1px solid var(--line,#27364d);padding:10px 14px;min-height:44px;border-radius:0}.ds-motion:hover{color:var(--cyan,#5ae4ff);border-color:var(--cyan,#5ae4ff)}.ds-motion:focus-visible{outline:2px solid var(--cyan,#5ae4ff);outline-offset:6px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "RIAN in the stage lights",
+    "overview": "The supplied artist profile sets the visual authority: navy stage darkness, cyan and magenta lighting, and actual portraits and performance imagery. The landing page keeps those materials and gives the artist room to lead.\n\nCondensed display lettering establishes the stage presence. Vietnamese body text remains open and readable, with restrained interface controls and a clear booking action. Motion adds light and photographic depth while preserving a complete static experience.",
+    "keyCharacteristics": [
+      "Source photography leads the first viewport.",
+      "Navy surfaces, cyan actions and magenta secondary accents.",
+      "Condensed display type with locally hosted Vietnamese body typography.",
+      "Square controls, hairline boundaries and varied image scale.",
+      "Optional lighting, entrance, pointer and scroll motion."
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve facts, names and source imagery from the PDF.",
+      "Do retain readable 1rem body copy on narrow screens.",
+      "Do keep the base content visible without JavaScript or animation.",
+      "Do use cyan focus and action treatments consistently."
+    ],
+    "donts": [
+      "Don't invent social URLs, recordings, clients, venues or testimonials.",
+      "Don't treat the source collage crops as higher-resolution original photographs.",
+      "Don't add audio playback controls without a supplied recording."
+    ]
+  }
+}
