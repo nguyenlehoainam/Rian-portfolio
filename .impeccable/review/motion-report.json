@@ -1,0 +1,13 @@
+{
+  "defaultMotionOn": true,
+  "ambientLightAnimations": 3,
+  "portraitRespondsToPointer": true,
+  "liveReducedMotionStops": true,
+  "animationsStopped": true,
+  "photographParallaxActive": true,
+  "manualPauseStops": true,
+  "parallaxReset": true,
+  "galleryCloseButton": true,
+  "clipboardFailureExplainsRecovery": true,
+  "bodyFontSize": "16px"
+}

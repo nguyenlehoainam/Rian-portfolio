@@ -1,0 +1,80 @@
+{
+  "views": [
+    {
+      "name": "desktop",
+      "title": "DJ RIAN — Rian in da house",
+      "width": 1440,
+      "documentWidth": 1440,
+      "headings": [
+        "DJ RIAN",
+        "Đứng saunhững set nhạc bùng nổ.",
+        "Âm nhạc của RIAN",
+        "Trong ánh đèn.Sau bàn DJ.",
+        "Hẹn gặptrên sân khấu."
+      ],
+      "brokenImages": [],
+      "overflowing": []
+    },
+    {
+      "name": "tablet",
+      "title": "DJ RIAN — Rian in da house",
+      "width": 768,
+      "documentWidth": 768,
+      "headings": [
+        "DJ RIAN",
+        "Đứng saunhững set nhạc bùng nổ.",
+        "Âm nhạc của RIAN",
+        "Trong ánh đèn.Sau bàn DJ.",
+        "Hẹn gặptrên sân khấu."
+      ],
+      "brokenImages": [],
+      "overflowing": []
+    },
+    {
+      "name": "mobile",
+      "title": "DJ RIAN — Rian in da house",
+      "width": 390,
+      "documentWidth": 390,
+      "headings": [
+        "DJ RIAN",
+        "Đứng saunhững set nhạc bùng nổ.",
+        "Âm nhạc của RIAN",
+        "Trong ánh đèn.Sau bàn DJ.",
+        "Hẹn gặptrên sân khấu."
+      ],
+      "brokenImages": [],
+      "overflowing": []
+    },
+    {
+      "name": "small-mobile",
+      "title": "DJ RIAN — Rian in da house",
+      "width": 320,
+      "documentWidth": 320,
+      "headings": [
+        "DJ RIAN",
+        "Đứng saunhững set nhạc bùng nổ.",
+        "Âm nhạc của RIAN",
+        "Trong ánh đèn.Sau bàn DJ.",
+        "Hẹn gặptrên sân khấu."
+      ],
+      "brokenImages": [],
+      "overflowing": []
+    }
+  ],
+  "interactions": {
+    "menuOpens": true,
+    "menuEscapeCloses": true,
+    "motionToggleChanges": true,
+    "reducedMotionDefault": true,
+    "galleryOpens": true,
+    "galleryImageLoads": true,
+    "galleryEscapeCloses": true,
+    "galleryFocusRestored": true,
+    "copyPhone": true,
+    "bookingLinks": 2,
+    "profilePdfLoads": true,
+    "noJsTitleVisible": true,
+    "noJsBookingVisible": true
+  },
+  "errors": []
+}
