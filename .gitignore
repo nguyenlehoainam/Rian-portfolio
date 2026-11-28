@@ -1,0 +1,17 @@
+# Local tooling and temporary QA dependencies
+/tmp/
+/impeccable/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Machine-specific hosting and design-session state
+/rian-portfolio/.openai/
+/.impeccable/questions/
+/.impeccable/review/*.png
+
+# Local secrets
+.env
+.env.*
+!.env.example
