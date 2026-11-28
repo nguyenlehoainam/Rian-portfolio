@@ -1,0 +1,106 @@
+{
+  "source": "DJ_RIAN_Profile_2_trang.pdf",
+  "images": [
+    {
+      "file": "rian-photo-01.png",
+      "width": 1055,
+      "height": 1491,
+      "pages": [
+        1
+      ],
+      "xref": 3,
+      "placements": [
+        [
+          0.0,
+          0.0,
+          1039.0,
+          1513.0
+        ]
+      ],
+      "notes": "Flattened page-1 poster including text and collage; not separate original portrait."
+    },
+    {
+      "file": "rian-photo-02.png",
+      "width": 1039,
+      "height": 1513,
+      "pages": [
+        2
+      ],
+      "xref": 5,
+      "placements": [
+        [
+          0.0,
+          0.0,
+          1039.0,
+          1513.0
+        ]
+      ],
+      "notes": "Original embedded page-2 background artwork, without PDF text overlay."
+    },
+    {
+      "file": "hero-wide.png",
+      "width": 1039,
+      "height": 470,
+      "derived_from": "rian-photo-02.png",
+      "crop_pixels": [
+        0,
+        0,
+        1039,
+        470
+      ],
+      "notes": "Crop of original embedded page-2 artwork; no generated content."
+    },
+    {
+      "file": "hero-portrait.png",
+      "width": 549,
+      "height": 470,
+      "derived_from": "rian-photo-02.png",
+      "crop_pixels": [
+        490,
+        0,
+        1039,
+        470
+      ],
+      "notes": "Crop of original embedded page-2 artwork; no generated content."
+    },
+    {
+      "file": "stage-wide.png",
+      "width": 1039,
+      "height": 283,
+      "derived_from": "rian-photo-02.png",
+      "crop_pixels": [
+        0,
+        1230,
+        1039,
+        1513
+      ],
+      "notes": "Crop of original embedded page-2 artwork; no generated content."
+    },
+    {
+      "file": "performance-01.png",
+      "width": 358,
+      "height": 318,
+      "derived_from": "rian-photo-01.png",
+      "crop_pixels": [
+        697,
+        337,
+        1055,
+        655
+      ],
+      "notes": "Crop from source PDF collage; includes original frame and adjacent artwork, no generated content."
+    },
+    {
+      "file": "performance-02.png",
+      "width": 408,
+      "height": 270,
+      "derived_from": "rian-photo-01.png",
+      "crop_pixels": [
+        647,
+        652,
+        1055,
+        922
+      ],
+      "notes": "Crop from source PDF collage; includes original frame and adjacent artwork, no generated content."
+    }
+  ]
+}

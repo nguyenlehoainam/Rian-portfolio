@@ -1,0 +1,32 @@
+{
+  "source": "DJ_RIAN_Profile_2_trang.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "DJ RIAN\nSTAGE NAME : DJ RIAN\nNumber: 0896387033\nStyle Music: Vinahouse, Houselak, Open Format\nFb: Duong Rian\nTiktok: Rian\nWORK EXPERIENCE : 5 Year For DJ\nRIAN IN DA HOUSE",
+      "width": 1039.0,
+      "height": 1513.0,
+      "extraction_method": "Visual transcription from raster page, verified against page-1-preview.png"
+    },
+    {
+      "page": 2,
+      "text": "ARTIST MESSAGE\nDJ RIAN05 YEARS  /  VINAHOUSE  /  HOUSELAK  /  OPEN FORMAT\n01  /  LỜI GIỚI THIỆU\n02  /  ARTIST STATEMENT\nTôi là DJ RIAN, người đứng sau những set nhạc bùng nổ với hành trình 5 năm\ngắn bó cùng bàn DJ. Trong suốt nửa thập kỷ làm nghề, tôi luôn biết cách làm\nchủ không khí và dẫn dắt cảm xúc khán giả qua từng giai điệu. Với tư duy âm\nnhạc linh hoạt cùng kỹ thuật xử lý mượt mà, DJ RIAN tự tin biến mọi không gian\nsự kiện thành những bữa tiệc âm thanh cuồng nhiệt và đáng nhớ nhất.\nI am DJ RIAN, the creative force behind explosive DJ sets, with five years of\nexperience behind the decks. Throughout this half-decade, I have mastered\nthe art of commanding the atmosphere and guiding the audience’s\nemotions through every beat. With a versatile musical approach and\nseamless technical execution, I am confident in my ability to transform any\nevent space into an electrifying and unforgettable sonic celebration.",
+      "width": 1039.0,
+      "height": 1513.0
+    }
+  ],
+  "profile": {
+    "stage_name": "DJ RIAN",
+    "phone": "0896387033",
+    "music_styles": [
+      "Vinahouse",
+      "Houselak",
+      "Open Format"
+    ],
+    "facebook_display_name": "Duong Rian",
+    "tiktok_display_name": "Rian",
+    "experience_years": 5,
+    "tagline": "RIAN IN DA HOUSE",
+    "social_urls": null
+  }
+}
